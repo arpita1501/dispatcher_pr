@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspaceFilter version="1.0">
+    <filter root="/conf/dsp" mode="merge"/>
+    <filter root="/content/dsp" mode="merge"/>
+    <filter root="/content/dam/dsp" mode="merge">
+        <exclude pattern="/content/dam/dsp(/.*)?"/>
+        <include pattern="/content/dam/dsp/jcr:content(/.*)?"/>
+    </filter>
+    <filter root="/content/dam/dsp/asset.jpg" mode="merge"/>
+    <filter root="/content/experience-fragments/dsp" mode="merge"/>
+</workspaceFilter>
